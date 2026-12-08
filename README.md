@@ -1,2 +1,5 @@
 "# MediTrack" 
 "MediTrack is a doctor appointment booking app for patients." 
+"" 
+"## Doctor List" 
+"See doctors.txt for available doctors and their timings." 

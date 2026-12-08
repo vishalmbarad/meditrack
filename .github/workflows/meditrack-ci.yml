@@ -1,0 +1,33 @@
+name: MediTrack CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: MediTrack Build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: List project files
+        run: ls -la
+
+      - name: Check required files
+        run: |
+          test -f README.md
+          test -f app.py
+          echo "All required files are present."
+
+      - name: Build passed
+        run: echo "MediTrack build passed successfully!"
